@@ -18,7 +18,7 @@
   "dependencies": {
     "colors": "^1.4.0",
     "commander": "^6.1.0",
-    "del": "^6.0.0",
+    "del": "^9.0.1",
     "node-cmd": "^3.0.0"
   },
   "devDependencies": {
